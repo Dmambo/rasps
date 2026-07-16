@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Core — HA OAuth redirect</title>
+<link rel="redirect_uri" href="core://auth" />
+</head>
+<body>
+<p>
+  This page exists only so Home Assistant's OAuth2 authorize step can fetch a
+  <code>client_id</code> URL and confirm it points at a page that declares the
+  app's redirect URI. You are not meant to see this in normal use — HA redirects
+  the device straight to <code>core://auth</code> before this ever renders.
+</p>
+</body>
+</html>
